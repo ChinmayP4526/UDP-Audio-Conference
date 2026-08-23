@@ -1,0 +1,47 @@
+# ==========================================
+# Root Level
+# ==========================================
+.DS_Store
+Thumbs.db
+*.log
+
+# ==========================================
+# Client (React.js + Vite)
+# ==========================================
+Client/node_modules/
+Client/dist/
+Client/dist-ssr/
+Client/.vite/
+Client/.eslintcache
+
+# Client Local Environments
+Client/.env
+Client/.env.local
+Client/.env.development.local
+Client/.env.test.local
+Client/.env.production.local
+
+# ==========================================
+# Server (Node.js) & UDP_Server
+# ==========================================
+Server/node_modules/
+UDP_Server/node_modules/
+
+# Server Local Environments
+Server/.env
+Server/.env.local
+UDP_Server/.env
+UDP_Server/.env.local
+
+# Build Outputs (If using TS or compilation)
+Server/dist/
+Server/build/
+UDP_Server/dist/
+UDP_Server/build/
+
+# ==========================================
+# IDEs and Editors
+# ==========================================
+.vscode/
+.idea/
+*.sw?
